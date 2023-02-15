@@ -1,6 +1,6 @@
 /node_modules
-.env*
 
 public/avatar
 
 dist/
+config.bat
