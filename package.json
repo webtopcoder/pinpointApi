@@ -6,9 +6,9 @@
   "license": "ISC",
   "main": "./dist/index.js",
   "scripts": {
-    "start": "NODE_ENV=production pm2 start dist/index.js --no-daemon",
-    "start:dev": "NODE_ENV=development nodemon --watch src --exec babel-node src --source-maps",
-    "build": "babel ./src --out-dir ./dist --copy-files",
+    "start": "node init && NODE_ENV=production pm2 start dist/index.js --no-daemon",
+    "start:dev": "node init && NODE_ENV=development nodemon --watch src --exec babel-node src --source-maps",
+    "build": "node init && babel ./src --out-dir ./dist --copy-files",
     "seed": "md-seed run",
     "test": "jest -i --colors --verbose --detectOpenHandles",
     "test:watch": "jest -i --watchAll",
